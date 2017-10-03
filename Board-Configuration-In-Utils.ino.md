@@ -56,6 +56,8 @@ here is an extract from utils.ino for the mega2560 v0.01 config
       
 break;  
 
-If a port is unused then it should be set to 255. That port will now be "greyed out" when the list is dislayed in TunerStudio.
-You do not need to use MCU pins in any particular order and you can leave out a port if you wish , eg is this case pinout[10] to pinout[12] are not used but pinout[13] is allocated an MCU pin.
+If a port is unused then it should be set to 255. That port will now be "greyed out" when the list is dislayed in TunerStudio.  
+You do not need to use MCU pins in any particular order and you can leave out a port if you wish ,   
+    eg is this case pinout[10] to pinout[12] are not used but pinout[13] is allocated an MCU pin.
+
 DO NOT DUPLICATE MCU PIN ALLOCATIONS , to do so will result in the system not operating as you desire!
