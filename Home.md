@@ -4,4 +4,4 @@ Welcome to the Speeduino-GearControl wiki!
 How to create or modify the utils.ino file to add your [Gearbox Configuration](https://github.com/Autohome2/Speeduino-GearControl/wiki/Gearbox-Configuration-in-Utils.ino) to GearControl.
 
 ## Board Configuration ## 
-How to create of modify the utils.ino file to add your board configuration to GearControl.
+How to create of modify the utils.ino file to add your [board configuration](https://github.com/Autohome2/Speeduino-GearControl/wiki/Board-Configuration-In-Utils.ino) to GearControl.
